@@ -24,7 +24,7 @@ On Windows:
 gradlew.bat build
 ```
 
-The remapped mod jar is written to `build/libs/goobaa-client-1.0.1.jar`.
+The remapped mod jar is written to `build/libs/goobaa-client-1.0.2.jar`.
 
 ## Run in IntelliJ IDEA
 

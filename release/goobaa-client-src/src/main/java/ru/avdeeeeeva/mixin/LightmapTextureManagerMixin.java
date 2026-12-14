@@ -21,7 +21,8 @@ public class LightmapTextureManagerMixin {
          value = "INVOKE",
          target = "Ljava/lang/Double;floatValue()F",
          ordinal = 1
-      )
+      ),
+      require = 0
    )
    private float goobaa$getGammaValue(Double instance) {
       if (Client.get() != null) {

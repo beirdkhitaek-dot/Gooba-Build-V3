@@ -16,7 +16,7 @@ import ru.avdeeeeeva.utils.render.custommodels.ICustomPlayerModelState;
 @Mixin({ArmorFeatureRenderer.class})
 public class ArmorFeatureRendererCustomModelsMixin {
    @Inject(
-      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;ILnet/minecraft/BipedEntityRenderState;FF)V"},
+      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;ILnet/minecraft/client/render/entity/state/BipedEntityRenderState;FF)V"},
       at = {@At("HEAD")},
       cancellable = true
    )

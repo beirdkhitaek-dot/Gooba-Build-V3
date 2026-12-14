@@ -19,7 +19,7 @@ import ru.avdeeeeeva.module.impl.misc.AutoReconnect;
 @Mixin({ConnectScreen.class})
 public class AutoReconnectMixin {
    @Inject(
-      method = {"connect(Lnet/minecraft/client/gui/screen/Screen;Lnet/minecraft/client/MinecraftClient;Lnet/minecraft/client/network/ServerAddress;Lnet/minecraft/client/network/ServerInfo;ZLnet/minecraft/CookieStorage;)V"},
+      method = {"connect(Lnet/minecraft/client/gui/screen/Screen;Lnet/minecraft/client/MinecraftClient;Lnet/minecraft/client/network/ServerAddress;Lnet/minecraft/client/network/ServerInfo;ZLnet/minecraft/client/network/CookieStorage;)V"},
       at = {@At("HEAD")},
       require = 0
    )

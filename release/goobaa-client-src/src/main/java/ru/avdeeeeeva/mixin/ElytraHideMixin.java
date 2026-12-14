@@ -20,7 +20,7 @@ import ru.avdeeeeeva.module.impl.render.Wings;
 @Mixin({ElytraFeatureRenderer.class})
 public class ElytraHideMixin {
    @Inject(
-      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;ILnet/minecraft/BipedEntityRenderState;FF)V"},
+      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;ILnet/minecraft/client/render/entity/state/BipedEntityRenderState;FF)V"},
       at = {@At("HEAD")},
       cancellable = true,
       require = 0

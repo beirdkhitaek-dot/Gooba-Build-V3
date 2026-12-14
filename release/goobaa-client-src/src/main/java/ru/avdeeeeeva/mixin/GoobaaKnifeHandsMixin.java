@@ -19,7 +19,7 @@ import ru.avdeeeeeva.module.impl.render.inspect.WeaponInspect;
 @Mixin({HeldItemRenderer.class})
 public abstract class GoobaaKnifeHandsMixin {
    @Inject(
-      method = {"renderItem(FLnet/minecraft/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
+      method = {"renderItem(FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
       at = {@At("HEAD")}
    )
    private void goobaa$handsBegin(float tickProgress, MatrixStack matrices, OrderedRenderCommandQueue queue, ClientPlayerEntity player, int light, CallbackInfo ci) {

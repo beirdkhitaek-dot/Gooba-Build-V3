@@ -24,7 +24,7 @@ public class BackGroundRendererMixin {
    private static final ThreadLocal<FogEvent> FOG_EVENT = new ThreadLocal<>();
 
    @Inject(
-      method = {"applyFog(Lnet/minecraft/client/render/Camera;ILnet/minecraft/RenderTickCounter;FLnet/minecraft/ClientWorld;)Lorg/joml/Vector4f;"},
+      method = {"applyFog(Lnet/minecraft/client/render/Camera;ILnet/minecraft/client/render/RenderTickCounter;FLnet/minecraft/client/world/ClientWorld;)Lorg/joml/Vector4f;"},
       at = {@At("HEAD")}
    )
    private void onApplyFogHead(
@@ -40,7 +40,7 @@ public class BackGroundRendererMixin {
    }
 
    @ModifyArgs(
-      method = {"applyFog(Lnet/minecraft/client/render/Camera;ILnet/minecraft/RenderTickCounter;FLnet/minecraft/ClientWorld;)Lorg/joml/Vector4f;"},
+      method = {"applyFog(Lnet/minecraft/client/render/Camera;ILnet/minecraft/client/render/RenderTickCounter;FLnet/minecraft/client/world/ClientWorld;)Lorg/joml/Vector4f;"},
       at = @At(
          value = "INVOKE",
          target = "Lnet/minecraft/client/render/fog/FogRenderer;applyFog(Ljava/nio/ByteBuffer;ILorg/joml/Vector4f;FFFFFF)V"
@@ -62,7 +62,7 @@ public class BackGroundRendererMixin {
    }
 
    @Inject(
-      method = {"applyFog(Lnet/minecraft/client/render/Camera;ILnet/minecraft/RenderTickCounter;FLnet/minecraft/ClientWorld;)Lorg/joml/Vector4f;"},
+      method = {"applyFog(Lnet/minecraft/client/render/Camera;ILnet/minecraft/client/render/RenderTickCounter;FLnet/minecraft/client/world/ClientWorld;)Lorg/joml/Vector4f;"},
       at = {@At("RETURN")},
       cancellable = true
    )

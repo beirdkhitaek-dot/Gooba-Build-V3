@@ -61,7 +61,7 @@ public abstract class HeldItemRendererMixin {
    }
 
    @WrapOperation(
-      method = {"renderItem(FLnet/minecraft/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
+      method = {"renderItem(FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
       at = {@At(
          value = "INVOKE",
          target = "Lnet/minecraft/client/util/math/MatrixStack;multiply(Lorg/joml/Quaternionfc;)V",
@@ -86,7 +86,7 @@ public abstract class HeldItemRendererMixin {
    }
 
    @WrapOperation(
-      method = {"renderItem(FLnet/minecraft/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
+      method = {"renderItem(FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
       at = {@At(
          value = "INVOKE",
          target = "Lnet/minecraft/client/util/math/MatrixStack;multiply(Lorg/joml/Quaternionfc;)V",
@@ -116,7 +116,7 @@ public abstract class HeldItemRendererMixin {
    }
 
    @Inject(
-      method = {"renderItem(FLnet/minecraft/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
+      method = {"renderItem(FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;Lnet/minecraft/client/network/ClientPlayerEntity;I)V"},
       at = {@At("HEAD")}
    )
    private void onRenderItemPre(float tickProgress, MatrixStack matrices, OrderedRenderCommandQueue queue, ClientPlayerEntity player, int light, CallbackInfo ci) {
@@ -170,7 +170,7 @@ public abstract class HeldItemRendererMixin {
       method = {"renderFirstPersonItem"},
       at = {@At(
          value = "INVOKE",
-         target = "Lnet/minecraft/client/render/item/HeldItemRenderer;swingArm(FLnet/minecraft/MatrixStack;ILnet/minecraft/Arm;)V"
+         target = "Lnet/minecraft/client/render/item/HeldItemRenderer;swingArm(FLnet/minecraft/client/util/math/MatrixStack;ILnet/minecraft/util/Arm;)V"
       )}
    )
    private void handAnimationHook(

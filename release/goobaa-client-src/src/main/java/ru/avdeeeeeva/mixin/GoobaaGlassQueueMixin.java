@@ -20,7 +20,7 @@ import ru.avdeeeeeva.module.impl.render.XRayFx;
 @Mixin({OrderedRenderCommandQueueImpl.class, BatchingRenderCommandQueue.class})
 public abstract class GoobaaGlassQueueMixin {
    @Inject(
-      method = {"submitModel(Lnet/minecraft/client/model/Model;Ljava/lang/Object;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/RenderLayer;IIILnet/minecraft/Sprite;ILnet/minecraft/ModelCommandRenderer$CrumblingOverlayCommand;)V"},
+      method = {"submitModel(Lnet/minecraft/client/model/Model;Ljava/lang/Object;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/RenderLayer;IIILnet/minecraft/client/texture/Sprite;ILnet/minecraft/client/render/command/ModelCommandRenderer$CrumblingOverlayCommand;)V"},
       at = {@At("HEAD")},
       cancellable = true
    )
@@ -44,7 +44,7 @@ public abstract class GoobaaGlassQueueMixin {
    }
 
    @Inject(
-      method = {"submitModelPart(Lnet/minecraft/client/model/ModelPart;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/RenderLayer;IILnet/minecraft/Sprite;ZZILnet/minecraft/ModelCommandRenderer$CrumblingOverlayCommand;I)V"},
+      method = {"submitModelPart(Lnet/minecraft/client/model/ModelPart;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/RenderLayer;IILnet/minecraft/client/texture/Sprite;ZZILnet/minecraft/client/render/command/ModelCommandRenderer$CrumblingOverlayCommand;I)V"},
       at = {@At("HEAD")},
       cancellable = true
    )

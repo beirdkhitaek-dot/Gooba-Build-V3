@@ -24,7 +24,7 @@ public class ArmorTrimProtectMixin {
    private static boolean goobaa$self;
 
    @Inject(
-      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;ILnet/minecraft/BipedEntityRenderState;FF)V"},
+      method = {"render(Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;ILnet/minecraft/client/render/entity/state/BipedEntityRenderState;FF)V"},
       at = {@At("HEAD")}
    )
    private void goobaa$whose(MatrixStack matrices, OrderedRenderCommandQueue queue, int light, BipedEntityRenderState state, float yaw, float pitch, CallbackInfo ci) {

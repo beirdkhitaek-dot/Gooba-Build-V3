@@ -12,6 +12,10 @@ repositories {
 
 loom {
     accessWidenerPath = file('src/main/resources/client.accesswidener')
+    mixin {
+        useLegacyMixinAp = true
+        defaultRefmapName = 'goobaa-client-refmap.json'
+    }
 }
 
 dependencies {

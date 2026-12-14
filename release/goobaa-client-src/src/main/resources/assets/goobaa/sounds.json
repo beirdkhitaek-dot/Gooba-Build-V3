@@ -1,0 +1,794 @@
+{
+ "cs2.bknife_draw01": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_draw01",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_draw02": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_draw02",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look01_a": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look01_a",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look01_ab": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look01_ab",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look01_b": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look01_b",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look02_a": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look02_a",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look02_ab": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look02_ab",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look02_b": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look02_b",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look03_a": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look03_a",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look03_ab": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look03_ab",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.bknife_look03_b": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/bknife_look03_b",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_deploy1": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_deploy1",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_push_attack1_heavy_01": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_push_attack1_heavy_01",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_push_attack1_heavy_02": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_push_attack1_heavy_02",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_push_attack1_heavy_03": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_push_attack1_heavy_03",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_push_attack1_heavy_04": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_push_attack1_heavy_04",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_push_draw": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_push_draw",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_push_lookat_end": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_push_lookat_end",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_push_lookat_start": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_push_lookat_start",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_slash1": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_slash1",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.knife_slash2": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/knife_slash2",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.stilletto_draw_01": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/stilletto_draw_01",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.stilletto_flip_01": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/stilletto_flip_01",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.stilletto_flip_02": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/stilletto_flip_02",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.stilletto_flip_03": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/stilletto_flip_03",
+    "stream": false
+   }
+  ]
+ },
+ "cs2.stilletto_flip_04": {
+  "sounds": [
+   {
+    "name": "goobaa:cs2/stilletto_flip_04",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_draw_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_draw_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_inspect_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_inspect_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_inspect_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_inspect_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_melee_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_melee_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_melee_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_melee_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_melee_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_melee_3",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_rotate_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_rotate_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_rotate_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_rotate_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.annihil.annihil_rotate_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/annihil/annihil_rotate_3",
+    "stream": false
+   }
+  ]
+ },
+ "df.cobra_vanguard.cobra_vanguard_draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/cobra_vanguard/cobra_vanguard_draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.cobra_vanguard.cobra_vanguard_draw_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/cobra_vanguard/cobra_vanguard_draw_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.cobra_vanguard.cobra_vanguard_inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/cobra_vanguard/cobra_vanguard_inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.cobra_vanguard.cobra_vanguard_inspect_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/cobra_vanguard/cobra_vanguard_inspect_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.cobra_vanguard.cobra_vanguard_melee_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/cobra_vanguard/cobra_vanguard_melee_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.cobra_vanguard.cobra_vanguard_melee_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/cobra_vanguard/cobra_vanguard_melee_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.cobra_vanguard.cobra_vanguard_melee_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/cobra_vanguard/cobra_vanguard_melee_3",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_draw_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_draw_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_inspect_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_inspect_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_rotate_a": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_rotate_a",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_rotate_b": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_rotate_b",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_rotate_c": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_rotate_c",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_swing_a": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_swing_a",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_swing_b": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_swing_b",
+    "stream": false
+   }
+  ]
+ },
+ "df.executor.executor_swing_c": {
+  "sounds": [
+   {
+    "name": "goobaa:df/executor/executor_swing_c",
+    "stream": false
+   }
+  ]
+ },
+ "df.mercy.draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/mercy/draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.mercy.draw_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/mercy/draw_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.mercy.inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/mercy/inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.mercy.melee_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/mercy/melee_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.mercy.melee_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/mercy/melee_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.mercy.melee_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/mercy/melee_3",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.draw_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/draw_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.melee_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/melee_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.melee_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/melee_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.polaris_rotate_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/polaris_rotate_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.polaris_rotate_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/polaris_rotate_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.polaris.polaris_rotate_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/polaris/polaris_rotate_3",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_inpsect_a": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_inpsect_a",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_raise_a": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_raise_a",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_rotate_a": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_rotate_a",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_rotate_b": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_rotate_b",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_rotate_c": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_rotate_c",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_swing_a": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_swing_a",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_swing_b": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_swing_b",
+    "stream": false
+   }
+  ]
+ },
+ "df.quenching.quenching_swing_c": {
+  "sounds": [
+   {
+    "name": "goobaa:df/quenching/quenching_swing_c",
+    "stream": false
+   }
+  ]
+ },
+ "df.shadowkiller.shadowkiller_deploy": {
+  "sounds": [
+   {
+    "name": "goobaa:df/shadowkiller/shadowkiller_deploy",
+    "stream": false
+   }
+  ]
+ },
+ "df.shadowkiller.shadowkiller_deploy_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/shadowkiller/shadowkiller_deploy_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.shadowkiller.shadowkiller_inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/shadowkiller/shadowkiller_inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.shadowkiller.shadowkiller_miss1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/shadowkiller/shadowkiller_miss1",
+    "stream": false
+   }
+  ]
+ },
+ "df.shadowkiller.shadowkiller_miss2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/shadowkiller/shadowkiller_miss2",
+    "stream": false
+   }
+  ]
+ },
+ "df.silencefd.draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/silencefd/draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.silencefd.inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/silencefd/inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.silencefd.melee_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/silencefd/melee_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.silencefd.melee_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/silencefd/melee_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.thieve_sea.draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/thieve_sea/draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.thieve_sea.draw_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/thieve_sea/draw_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.thieve_sea.inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/thieve_sea/inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.thieve_sea.melee_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/thieve_sea/melee_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.thieve_sea.melee_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/thieve_sea/melee_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.thieve_sea.melee_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/thieve_sea/melee_3",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_draw": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_draw",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_draw_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_draw_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_inspect": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_inspect",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_melee_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_melee_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_melee_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_melee_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_melee_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_melee_3",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_melee_r_1": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_melee_r_1",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_melee_r_2": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_melee_r_2",
+    "stream": false
+   }
+  ]
+ },
+ "df.treasure_kn.treasure_kn_melee_r_3": {
+  "sounds": [
+   {
+    "name": "goobaa:df/treasure_kn/treasure_kn_melee_r_3",
+    "stream": false
+   }
+  ]
+ }
+}

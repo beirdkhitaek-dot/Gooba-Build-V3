@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "client:item/tiktok_logo"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [72, 180, 0],
+      "translation": [1, 2, 3],
+      "scale": [0.6, 0.6, 0.6]
+    }
+  }
+}

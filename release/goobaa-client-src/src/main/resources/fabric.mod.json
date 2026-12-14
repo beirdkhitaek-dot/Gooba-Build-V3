@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "white",
+  "version": "1.0",
+  "name": "Goobaa Client",
+  "description": "Goobaa Client",
+  "icon": "assets/goobaa/icon.png",
+  "authors": [
+    "goobaa"
+  ],
+  "contact": {
+    "homepage": "",
+    "issues": ""
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "ru.avdeeeeeva.bootstrap.CoreBootstrap",
+      "ru.avdeeeeeva.bootstrap.ResourceBootstrap",
+      "ru.avdeeeeeva.bootstrap.RuntimeBootstrap",
+      "ru.avdeeeeeva.bootstrap.ServiceBootstrap"
+    ],
+    "client": [
+      "ru.avdeeeeeva.Client",
+      "ru.avdeeeeeva.bootstrap.CoreBootstrap",
+      "ru.avdeeeeeva.bootstrap.ResourceBootstrap",
+      "ru.avdeeeeeva.bootstrap.RuntimeBootstrap",
+      "ru.avdeeeeeva.bootstrap.ServiceBootstrap"
+    ]
+  },
+  "mixins": [
+    "mixin.json"
+  ],
+  "accessWidener": "client.accesswidener",
+  "depends": {
+    "fabricloader": "\u003e\u003d0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": "\u003e\u003d21"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/kotlin-stdlib-1.9.20.jar"
+    },
+    {
+      "file": "META-INF/jars/kotlinx-serialization-core-jvm-1.6.3.jar"
+    },
+    {
+      "file": "META-INF/jars/media-player-info-0.1.0.jar"
+    }
+  ]
+}

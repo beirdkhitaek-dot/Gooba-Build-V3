@@ -1,0 +1,25 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "client:font/rank_media.png",
+      "ascent": 4,
+      "height": 5,
+      "chars": [""]
+    },
+    {
+      "type": "bitmap",
+      "file": "client:font/rank_staff.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [""]
+    },
+    {
+      "type": "bitmap",
+      "file": "client:font/rank_dev.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": [""]
+    }
+  ]
+}
